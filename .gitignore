@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# Never commit memory dumps or reconstructed personal transcripts
+*.dmp
+*.bin
+*.raw
+*.mdmp
+recon_out/
+output/
